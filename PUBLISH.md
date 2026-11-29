@@ -47,6 +47,18 @@ Only after Michael's own "publish":
 3. Deploy the merge commit to production with `BRANCH=main` (see
    `/workspace/cloudflare/DEPLOY.md`), then verify links and redirects.
 
+
+## Last updated stamp
+
+`deploy_pages.sh prepare` runs `tools/stamp_last_updated.py` on the deploy
+copy of the home page, after `publish_check` and after `tools/` is excluded.
+The stamp is America/Denver time, labeled MT (MST/MDT-correct clock, MT
+label), in the form `Last updated: Nov 27, 2026, 1:06 PM MT`. It is not
+stored in git. Every publish path that uses this prepare step gets a fresh
+stamp: `publish.sh` preview and production deploys, the daily schedule
+refresh, the daily 7-day article check, and other routines that publish
+through `publish.sh`.
+
 ## Limits the publish check enforces
 
 | Check | Limit |

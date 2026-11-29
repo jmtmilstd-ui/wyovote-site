@@ -60,6 +60,9 @@ unreferenced:tools/mark_outside_links.py
 # Puts the Deeper dive button on official pages. Not a site asset.
 unreferenced:tools/stamp_deeper_dive.py
 
+# Writes the home-page last-updated stamp at deploy time. Not a site asset.
+unreferenced:tools/stamp_last_updated.py
+
 # Compact research used by that rebuild. Not linked from a page.
 unreferenced:data/candidate-research/2026-primary/part-01.json
 unreferenced:data/candidate-research/2026-primary/part-02.json

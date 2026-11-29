@@ -477,6 +477,14 @@ tr:last-child td {
   margin-top: 0.2rem;
 }
 
+.last-updated,
+.last-updated time {
+  color: #142117;
+  font-size: 0.95rem;
+  line-height: 1.4;
+  font-style: normal;
+}
+
 .photo-credit {
   color: #142117;
   font-size: 0.95rem;
