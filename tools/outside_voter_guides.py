@@ -60,7 +60,7 @@ _EMPTY_ENDORSE_ROW = re.compile(
 _NATHANIELS_PICKS = re.compile(
     r"(?:(?<=\s)|(?<=^)|(?<=>))"
     r"Nathaniel(?:&#x27;|&apos;|')s Picks\s*"
-    r"\(\s*Sway voting group by Nathaniel Williams\s*\)",
+    r"\(\s*Sway voting group by Nathaniel Williams\s*\)\s*",
     re.I,
 )
 
@@ -442,6 +442,13 @@ def scrub_html(html: str) -> str:
 
     out = _SOURCE_LI.sub(_li, html)
     out = scrub_text(out)
+    # Trim leftover spaces in an Endorsements cell after a phrase is removed.
+    out = re.sub(
+        r'(<tr><th scope="row">Endorsements</th><td>)(.*?)(</td></tr>)',
+        lambda m: m.group(1) + m.group(2).strip() + m.group(3),
+        out,
+        flags=re.I | re.S,
+    )
     out = _EMPTY_SOURCES_BLOCK.sub("", out)
     out = _EMPTY_ENDORSE_ROW.sub("", out)
     # If a sources ul is now empty but the wrapper regex missed (whitespace/indent)
