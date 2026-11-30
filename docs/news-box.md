@@ -85,11 +85,11 @@ To add a regular article:
 
 ## Current items
 
-The supplemental-budget article is the current news, published Nov. 23, 2026. Its dateline is “Week of Nov 23, 2026.”
+The Revenue Committee and 2027 session calendar article is the current news, published Nov. 30, 2026. Its dateline is “Week of Nov 30, 2026.”
 
-The new-leaders article (Nov. 16, 2026) moved to the front of `archive`.
+The supplemental-budget article (Nov. 23, 2026) moved to the front of `archive`.
 
-The next scheduled news article is Monday, Nov. 30, 2026. That article replaces this one.
+The next scheduled news article is Monday, Dec. 7, 2026. That article replaces this one.
 
 The Nov. 11, 2026 certified election results article is a normal archived news article.
 
