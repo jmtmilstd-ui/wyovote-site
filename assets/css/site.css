@@ -1142,10 +1142,34 @@ ol.method-steps li {
 
 .session-missing {
   margin: 0;
-  font-size: 1rem;
+  font-size: 0.95rem;
   font-weight: 700;
   color: #142117;
+  line-height: 1.25;
+  width: calc(2 * 3.2rem + 0.22rem);
+  max-width: calc(2 * 3.2rem + 0.22rem);
 }
+
+.session-cell-empty {
+  /* Year only; no report tiles yet. Keeps the Budget column aligned. */
+}
+
+.daily-reports-foot {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.25rem;
+  margin: 0.7rem 0 0.15rem;
+}
+
+.daily-wyovote-date {
+  margin: 0;
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: #142117;
+  line-height: 1.25;
+}
+
 
 .icon-tiles {
   display: grid;

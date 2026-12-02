@@ -45,10 +45,17 @@
         <section aria-labelledby="reports-heading">
           <div class="reports-sessions">
           <p id="reports-note">Two-page summaries, House and Senate. Rank is by rating. Alpha is by name.</p>
-          <!-- Newest pair first. To add the next term, insert two cells at the top of this grid: the General Session year (for example 2027) and an empty Budget Session cell, <div class="session-cell session-cell-empty"></div>. -->
+          <!-- Newest pair first. Home shows six years (three General / Budget pairs). When a new General Session year is added at the top with an empty Budget Session cell, the oldest pair moves to archive/reports.html. -->
           <div class="session-grid">
             <h2 class="session-head">General Session</h2>
             <h2 class="session-head">Budget Session</h2>
+            <div class="session-cell">
+              <p class="report-year">2027</p>
+              <p class="session-missing">Awaiting Session Completion</p>
+            </div>
+            <div class="session-cell session-cell-empty">
+              <p class="report-year">2028</p>
+            </div>
             <div class="session-cell">
               <p class="report-year">2025</p>
               <ul class="icon-tiles">
@@ -77,22 +84,15 @@
                 <li><a href="reports/2024/wyovote_2024_Ratings_Alpha_2p_106_v2.1.pdf" aria-label="2024 Alpha, two pages"><svg class="tile-icon" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><path d="M10 6h18l10 10v26H10z" fill="#ffffff" stroke="#146b31" stroke-width="3"/><path d="M28 6v10h10" fill="none" stroke="#146b31" stroke-width="3"/><text x="24" y="36" text-anchor="middle" font-size="16" font-family="Georgia, serif" font-weight="700" fill="#146b31">A</text></svg><span>Alpha</span></a></li>
               </ul>
             </div>
-            <div class="session-cell">
-              <p class="report-year">2021</p>
-              <ul class="icon-tiles">
-                <li><a href="reports/2021/wyovote_2021_Ratings_Ranked_2p_105_v2.3.pdf" aria-label="2021 Ratings Ranked, two pages"><svg class="tile-icon" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><path d="M10 6h18l10 10v26H10z" fill="#ffffff" stroke="#146b31" stroke-width="3"/><path d="M28 6v10h10" fill="none" stroke="#146b31" stroke-width="3"/><rect x="16" y="22" width="16" height="3" fill="#146b31"/><rect x="16" y="28" width="12" height="3" fill="#146b31"/><rect x="16" y="34" width="8" height="3" fill="#146b31"/></svg><span>Rank</span></a></li>
-                <li><a href="reports/2021/wyovote_2021_Ratings_Alpha_2p_106_v2.1.pdf" aria-label="2021 Alpha, two pages"><svg class="tile-icon" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><path d="M10 6h18l10 10v26H10z" fill="#ffffff" stroke="#146b31" stroke-width="3"/><path d="M28 6v10h10" fill="none" stroke="#146b31" stroke-width="3"/><text x="24" y="36" text-anchor="middle" font-size="16" font-family="Georgia, serif" font-weight="700" fill="#146b31">A</text></svg><span>Alpha</span></a></li>
-              </ul>
-            </div>
-            <div class="session-cell">
-              <p class="report-year">2022</p>
-              <ul class="icon-tiles">
-                <li><a href="reports/2022/wyovote_2022_Ratings_Ranked_2p_105_v2.3.pdf" aria-label="2022 Ratings Ranked, two pages"><svg class="tile-icon" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><path d="M10 6h18l10 10v26H10z" fill="#ffffff" stroke="#146b31" stroke-width="3"/><path d="M28 6v10h10" fill="none" stroke="#146b31" stroke-width="3"/><rect x="16" y="22" width="16" height="3" fill="#146b31"/><rect x="16" y="28" width="12" height="3" fill="#146b31"/><rect x="16" y="34" width="8" height="3" fill="#146b31"/></svg><span>Rank</span></a></li>
-                <li><a href="reports/2022/wyovote_2022_Ratings_Alpha_2p_106_v2.1.pdf" aria-label="2022 Alpha, two pages"><svg class="tile-icon" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><path d="M10 6h18l10 10v26H10z" fill="#ffffff" stroke="#146b31" stroke-width="3"/><path d="M28 6v10h10" fill="none" stroke="#146b31" stroke-width="3"/><text x="24" y="36" text-anchor="middle" font-size="16" font-family="Georgia, serif" font-weight="700" fill="#146b31">A</text></svg><span>Alpha</span></a></li>
-              </ul>
-            </div>
           </div>
           </div>
+          <!-- HOME-DAILY:START (built by tools/build_home_daily.py from data/daily-wyovote.json. Do not edit by hand.) -->
+          <p class="daily-reports-foot">
+            <a class="how-ratings-btn" href="session/daily.html">Daily WyoVote</a>
+            <span class="daily-wyovote-date">Scheduled for 1/15/27</span>
+          </p>
+          <!-- HOME-DAILY:END -->
+
           <p class="older-reports"><a href="archive/reports.html">Full reports and older years in Archive</a></p>
           <p class="how-ratings-foot home-action-btns">
             <a class="how-ratings-btn" href="schedule/index.html">Current Schedule</a>
