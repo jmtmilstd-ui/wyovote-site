@@ -1,22 +1,11 @@
 {
- "generated": "2026-11-29T05:44:58.100622-07:00",
- "schedule_date": "2026-11-29",
+ "generated": "2026-12-02T05:44:59.966568-07:00",
+ "schedule_date": "2026-12-02",
  "counties": {
   "weston": {
    "name": "Weston",
-   "updated": "Nov. 29, 2026, 5:44 a.m. MT",
+   "updated": "Dec. 2, 2026, 5:44 a.m. MT",
    "events": [
-    {
-     "county": "weston",
-     "source": "weston-bocc",
-     "body": "Weston County Commissioners",
-     "date": "2026-12-01",
-     "time": "9:00 a.m. MT",
-     "location": "Commissioners' Room, Weston County Courthouse, 1 West Main Street, Newcastle",
-     "note": "Agenda posted",
-     "url": "https://www.westongov.com/wp-content/uploads/2026/11/12-01-2026-Agenda.pdf",
-     "kind": "posted"
-    },
     {
      "county": "weston",
      "source": "newcastle",
@@ -179,7 +168,7 @@
      "url": "https://www.westongov.com/county-commissioners/agendas/",
      "status": "ok",
      "method": "agenda_links",
-     "posted": 1,
+     "posted": 0,
      "regular": 3,
      "note": "",
      "posts": ""
@@ -254,30 +243,8 @@
   },
   "crook": {
    "name": "Crook",
-   "updated": "Nov. 29, 2026, 5:44 a.m. MT",
+   "updated": "Dec. 2, 2026, 5:44 a.m. MT",
    "events": [
-    {
-     "county": "crook",
-     "source": "crook-bocc",
-     "body": "Crook County Commissioners",
-     "date": "2026-12-01",
-     "time": "8:30 a.m. MT",
-     "location": "Commissioner's Room, Crook County Courthouse, 309 Cleveland Street, Sundance",
-     "note": "Meeting posted",
-     "url": "https://www.crookcounty.wy.gov/elected_officials/commissioners/2026_meeting_agendas___minutes.php",
-     "kind": "posted"
-    },
-    {
-     "county": "crook",
-     "source": "crook-notices",
-     "body": "Crook County public notices",
-     "date": "2026-12-01",
-     "time": "2:00 p.m. MT",
-     "location": "Crook County Courthouse, Sundance",
-     "note": "Public hearing or meeting (posted notice)",
-     "url": "https://www.crookcounty.wy.gov/public_notice/",
-     "kind": "posted"
-    },
     {
      "county": "crook",
      "source": "crook-bocc",
@@ -341,7 +308,7 @@
      "url": "https://www.crookcounty.wy.gov/elected_officials/commissioners/2026_meeting_agendas___minutes.php",
      "status": "ok",
      "method": "text_dates",
-     "posted": 2,
+     "posted": 1,
      "regular": 2,
      "note": "",
      "posts": ""
@@ -352,7 +319,7 @@
      "url": "https://www.crookcounty.wy.gov/public_notice/",
      "status": "ok",
      "method": "text_dates",
-     "posted": 3,
+     "posted": 2,
      "regular": 0,
      "note": "",
      "posts": ""
