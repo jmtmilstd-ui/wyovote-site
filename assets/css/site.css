@@ -4118,3 +4118,164 @@ body:has(.schedule-page) .site-footer .footer-links li.footer-guide { border-lef
   .county-weekly .sched-table tbody,
   .county-weekly .sched-table tr { display: block; width: 100%; }
 }
+
+/* Officials changeover: rating note, to-be-announced blocks, county pages, Directory.
+   Dark text on white or light backgrounds only (pages are printed). Portrait friendly. */
+.pf-norate,
+.pf-tba,
+.pf-prelim {
+  margin: 0.2rem 0 0;
+  font-size: 15pt;
+  font-weight: 700;
+  color: #142117;
+}
+
+.pf-prelim {
+  padding: 0.3rem 0.5rem;
+  border: 2px solid #142117;
+  background: #fff8e1;
+}
+
+.officials-rating-note {
+  margin: 0 0 1rem;
+  font-size: 14pt;
+  color: #142117;
+}
+
+.officials-jump .jump-btn.jump-directory {
+  border-width: 3px;
+  border-color: #142117;
+}
+
+.co-blank {
+  font-style: italic;
+  color: #142117;
+}
+
+.dir-letters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.3rem;
+  margin: 0 0 1rem;
+}
+
+.dir-letter {
+  display: inline-block;
+  min-width: 2.2rem;
+  padding: 0.3rem 0.45rem;
+  border: 2px solid #1f5d34;
+  border-radius: 0.3rem;
+  background: #ffffff;
+  color: #142117;
+  font-size: 14pt;
+  font-weight: 700;
+  text-align: center;
+  text-decoration: none;
+}
+
+a.dir-letter:hover,
+a.dir-letter:focus {
+  background: #eef6f0;
+}
+
+.dir-letter.dir-current {
+  border-color: #142117;
+  background: #eef6f0;
+  text-decoration: underline;
+}
+
+.dir-letter.dir-empty {
+  border-style: dashed;
+  border-color: #142117;
+  color: #142117;
+}
+
+.dir-count {
+  margin: 0 0 0.8rem;
+  font-size: 14pt;
+  color: #142117;
+}
+
+.dir-cards {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 0.7rem;
+  margin: 0 0 1rem;
+  padding: 0;
+  list-style: none;
+}
+
+@media (min-width: 701px) {
+  .dir-cards { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+@media (min-width: 1000px) {
+  .dir-cards { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+
+.dir-card {
+  margin: 0;
+  padding: 0.6rem 0.8rem;
+  border: 1px solid #142117;
+  border-radius: 4px;
+  background: #ffffff;
+  color: #142117;
+  break-inside: avoid;
+  page-break-inside: avoid;
+}
+
+.dir-name {
+  margin: 0 0 0.15rem;
+  font-size: 16pt;
+  line-height: 1.2;
+  color: #142117;
+}
+
+.dir-name a { color: #0e2a18; }
+
+.dir-office,
+.dir-where {
+  margin: 0;
+  font-size: 14pt;
+  font-weight: 700;
+  color: #142117;
+}
+
+.dir-where { font-weight: 400; }
+
+.dir-contact {
+  display: grid;
+  grid-template-columns: max-content 1fr;
+  gap: 0.1rem 0.5rem;
+  margin: 0.4rem 0 0.2rem;
+  font-size: 13pt;
+  color: #142117;
+}
+
+.dir-contact dt { font-weight: 700; }
+.dir-contact dd { margin: 0; overflow-wrap: anywhere; }
+.dir-contact a { color: #0e2a18; }
+
+.dir-note {
+  margin: 0.2rem 0 0;
+  font-size: 12pt;
+  color: #142117;
+}
+
+@media print {
+  .dir-cards { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .dir-letters { display: none; }
+}
+
+#co-contact {
+  margin-top: 1.6rem;
+}
+
+.dir-towns-nav { display: flex; flex-wrap: wrap; gap: 0.3rem; }
+.dir-towns-nav .dir-letter { min-width: 0; padding: 0.2rem 0.5rem; }
+.dir-town { break-inside: avoid; }
+.dir-town-name { font-size: 16pt; }
+.dir-town .dir-name { margin-top: 0; }
+.dir-town-officers { margin: 0.5rem 0 0; padding-left: 1.1rem; color: #142117; font-size: 12pt; }
+.dir-town-officers a { color: #0e2a18; }
+@media print { .dir-towns-nav { display: none; } }

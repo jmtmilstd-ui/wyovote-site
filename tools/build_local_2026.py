@@ -122,7 +122,7 @@ def status_line(info: dict) -> str:
 
 # Plain public notes. Collection problems stay in the status files, not on the page.
 NOTES = {
-    "Albany": "Official general county results were not posted as of November 13, 2026.",
+    "Albany": "County Commissioner uses the official second recount (clerk memorandum, November 11, 2026).",
     "Fremont": "Fremont's general results list surnames only.",
     "Johnson": "An official primary summary was not posted.",
 }

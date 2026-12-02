@@ -1,25 +1,25 @@
 {
   "county": "Albany",
-  "status": "partial",
+  "status": "complete",
   "cycle": "2026",
-  "retrieved_date": "2026-11-13",
+  "retrieved_date": "2026-12-01",
   "primary_status": "official",
-  "general_status": "not_yet_posted",
+  "general_status": "official",
   "races_primary": 16,
-  "races_general": 0,
+  "races_general": 8,
   "named_candidates": 20,
-  "rows": 36,
-  "checks_ok": 16,
+  "rows": 44,
+  "checks_ok": 24,
   "checks_failed": 0,
-  "issues": [
-    "Official 2026 general county results were not posted as of 2026-11-13."
-  ],
-  "notes": "Official 2026 primary keyed from the scanned official summary after 300-dpi visual verification. 2026 general is not on the Previous Election Results page as of 2026-11-13.",
+  "issues": [],
+  "notes": "Official 2026 primary keyed from the scanned official summary after 300-dpi visual verification. Official 2026 general (summary with certification, canvass Nov 6, 2026) and the official second commissioner recount (clerk memorandum Nov 11, 2026) keyed Dec 1, 2026 from the scanned official PDFs; every contest reconciles.",
   "sources": {
-    "results_page": "https://www.albanycountywy.gov/177/Previous-Election-Results",
+    "results_page": "https://www.albanycountywy.gov/176/Results-of-Election",
     "primary": "https://www.albanycountywy.gov/DocumentCenter/View/8370/2026-Primary-Election-Official-Results---Albany-County",
     "primary_status": "official",
-    "general_status": "not_yet_posted",
-    "notes": "Official 2026 primary keyed from the scanned official summary after 300-dpi visual verification. 2026 general is not on the Previous Election Results page as of 2026-11-13."
+    "general_status": "official",
+    "notes": "Official 2026 primary keyed from the scanned official summary after 300-dpi visual verification. Official 2026 general (summary with certification, canvass Nov 6, 2026) and the official second commissioner recount (clerk memorandum Nov 11, 2026) keyed Dec 1, 2026 from the scanned official PDFs; every contest reconciles.",
+    "general": "https://www.albanycountywy.gov/DocumentCenter/View/8518/2026-General-Election-Summary-Official-Results-with-Certification",
+    "commissioner_recount": "https://www.albanycountywy.gov/DocumentCenter/View/8519/Commissioner-Recount-Official-Results---2026-General-Election"
   }
 }

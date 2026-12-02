@@ -1,10 +1,10 @@
 # 2026 county-office collection status
 
-Retrieved 2026-11-13; updated 2026-11-14 (America/Denver): Goshen official, Johnson primary (unofficial), Platte added. Official clerk results unless marked.
+Retrieved 2026-11-13; updated 2026-11-14 (America/Denver): Goshen official, Johnson primary (unofficial), Platte added; 2026-12-01: Albany official general added (Johnson official primary still not posted). Official clerk results unless marked.
 
 | County | Status | Primary | General | Races (pri/gen) | Named candidates | Checks ok/fail | Issues |
 |--------|--------|---------|---------|-----------------|------------------|----------------|--------|
-| Albany | partial | official | not_yet_posted | 16/0 | 20 | 16/0 | Official 2026 general county results were not posted as of 2026-11-13. |
+| Albany | complete | official | official | 16/8 | 20 | 24/0 | Official general (summary with certification, canvass Nov 6, 2026) keyed Dec 1, 2026; County Commissioner uses the official second recount (clerk memorandum Nov 11, 2026). |
 | Big Horn | complete | official | official | 16/8 | 18 | 24/0 | — |
 | Campbell | complete | official | official | 16/8 | 22 | 24/0 | — |
 | Carbon | complete | official | official | 16/8 | 11 | 24/0 | — |

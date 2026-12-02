@@ -264,7 +264,7 @@ def build_year(Y):
           <p class="pf-none">No recent coverage found.</p>
         </section>
         <p class="pf-deeper"><a href="{s}-deep.html">Profile</a></p>
-        <p class="pf-foot">Ranks and bands are {'copied from the ' if Y >= 2021 else 'from the '}{src}. Preview page, built {BUILT}.</p>
+        <p class="pf-foot">Ranks and bands are {'copied from the ' if Y >= 2021 else 'from the '}{src}.</p>
       </div>
     </main>
 '''

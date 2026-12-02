@@ -1,0 +1,818 @@
+{
+ "as_of": "2026-12-01",
+ "members": 93,
+ "kinds": {
+  "new": 36,
+  "returning": 41,
+  "holdover": 14,
+  "switch": 2
+ },
+ "outgoing": [
+  "andrew",
+  "barlow",
+  "bear",
+  "biteman",
+  "brady",
+  "brown-gary",
+  "brown-landon",
+  "guggenmos",
+  "harshman",
+  "heiner",
+  "hicks",
+  "hoeft",
+  "hutchings",
+  "ide",
+  "johnson",
+  "kelly",
+  "landen",
+  "larson",
+  "laursen",
+  "lien",
+  "locke",
+  "lucas",
+  "mccann",
+  "neiman",
+  "pappas",
+  "pendergraft",
+  "rodriguezwilliams",
+  "schmid",
+  "singh",
+  "smith",
+  "tarver",
+  "wasserburger",
+  "webb",
+  "webber",
+  "wharff",
+  "winter"
+ ],
+ "archive_pages": 187,
+ "archive_latest_links_fixed": 0,
+ "files_with_rewritten_links": 0,
+ "redirect_rules": 144,
+ "county_pages": 23,
+ "county_officers": 255,
+ "town_officers": 508,
+ "blank_seats": [
+  [
+   "Albany",
+   "municipal",
+   "Laramie Mayor"
+  ],
+  [
+   "Big Horn",
+   "municipal",
+   "Greybull Town Council (2-year)"
+  ],
+  [
+   "Carbon",
+   "municipal",
+   "Rawlins Mayor"
+  ],
+  [
+   "Hot Springs",
+   "municipal",
+   "Kirby Town Council (2-year)"
+  ],
+  [
+   "Natrona",
+   "municipal",
+   "Casper Mayor"
+  ],
+  [
+   "Niobrara",
+   "municipal",
+   "Town of Manville Mayor"
+  ],
+  [
+   "Niobrara",
+   "municipal",
+   "Town of Manville Council"
+  ],
+  [
+   "Washakie",
+   "municipal",
+   "Ten Sleep Mayor"
+  ],
+  [
+   "Washakie",
+   "municipal",
+   "Ten Sleep Council"
+  ]
+ ],
+ "directory_pages": 25,
+ "directory_entries": 850,
+ "directory_towns": 99,
+ "directory_town_officers": 498,
+ "directory_letters": {
+  "A": 27,
+  "B": 85,
+  "C": 63,
+  "D": 38,
+  "E": 24,
+  "F": 26,
+  "G": 29,
+  "H": 68,
+  "I": 6,
+  "J": 26,
+  "K": 39,
+  "L": 38,
+  "M": 68,
+  "N": 19,
+  "O": 9,
+  "P": 29,
+  "R": 36,
+  "S": 109,
+  "T": 27,
+  "V": 13,
+  "W": 64,
+  "Y": 4,
+  "Z": 3
+ },
+ "earlier_ranks_new": [
+  [
+   "Tony Niemiec",
+   [
+    2024,
+    2023
+   ]
+  ],
+  [
+   "Albert Sommers",
+   [
+    2024,
+    2023,
+    2022,
+    2021,
+    2020,
+    2019,
+    2018,
+    2017,
+    2016,
+    2015
+   ]
+  ],
+  [
+   "R. J. Kost",
+   [
+    2022,
+    2021,
+    2020,
+    2019
+   ]
+  ]
+ ],
+ "leadership_status": "preliminary",
+ "roster": [
+  {
+   "district": "H01",
+   "name": "Troy Claycomb",
+   "slug": "claycomb",
+   "kind": "new",
+   "legID": 2149
+  },
+  {
+   "district": "H02",
+   "name": "JD Williams",
+   "slug": "williams",
+   "kind": "returning",
+   "legID": 2087
+  },
+  {
+   "district": "H03",
+   "name": "Earl Collier",
+   "slug": "collier",
+   "kind": "new",
+   "legID": 2151
+  },
+  {
+   "district": "H04",
+   "name": "Jeremy Haroldson",
+   "slug": "haroldson",
+   "kind": "returning",
+   "legID": 2071
+  },
+  {
+   "district": "H05",
+   "name": "Joe Speckner",
+   "slug": "speckner",
+   "kind": "new",
+   "legID": 2152
+  },
+  {
+   "district": "H06",
+   "name": "Tomi Strock",
+   "slug": "strock",
+   "kind": "returning",
+   "legID": 2094
+  },
+  {
+   "district": "H07",
+   "name": "Bob Nicholas",
+   "slug": "nicholas",
+   "kind": "returning",
+   "legID": 1980
+  },
+  {
+   "district": "H08",
+   "name": "Luke Reiner",
+   "slug": "reiner",
+   "kind": "new",
+   "legID": 2169
+  },
+  {
+   "district": "H09",
+   "name": "Boyd Wiggam",
+   "slug": "wiggam",
+   "kind": "new",
+   "legID": 2170
+  },
+  {
+   "district": "H10",
+   "name": "Justin Fornstrom",
+   "slug": "fornstrom",
+   "kind": "returning",
+   "legID": 2146
+  },
+  {
+   "district": "H11",
+   "name": "Britney Tennant",
+   "slug": "tennant",
+   "kind": "new",
+   "legID": 2171
+  },
+  {
+   "district": "H12",
+   "name": "Clarence Styvar",
+   "slug": "styvar",
+   "kind": "returning",
+   "legID": 2051
+  },
+  {
+   "district": "H13",
+   "name": "Ken Chestek",
+   "slug": "chestek",
+   "kind": "returning",
+   "legID": 2095
+  },
+  {
+   "district": "H14",
+   "name": "Trey Sherwood",
+   "slug": "sherwood",
+   "kind": "returning",
+   "legID": 2072
+  },
+  {
+   "district": "H15",
+   "name": "Pam Thayer",
+   "slug": "thayer",
+   "kind": "returning",
+   "legID": 2119
+  },
+  {
+   "district": "H16",
+   "name": "Mike Yin",
+   "slug": "yin",
+   "kind": "returning",
+   "legID": 2054
+  },
+  {
+   "district": "H17",
+   "name": "Elizabeth Bingham",
+   "slug": "bingham",
+   "kind": "new",
+   "legID": 2172
+  },
+  {
+   "district": "H18",
+   "name": "Kenneth Roberts",
+   "slug": "roberts",
+   "kind": "new",
+   "legID": 2153
+  },
+  {
+   "district": "H19",
+   "name": "Chad Stephens",
+   "slug": "stephens",
+   "kind": "new",
+   "legID": 2154
+  },
+  {
+   "district": "H20",
+   "name": "Albert Sommers",
+   "slug": "sommers",
+   "kind": "new",
+   "legID": 1991
+  },
+  {
+   "district": "H21",
+   "name": "McKay Erickson",
+   "slug": "erickson",
+   "kind": "returning",
+   "legID": 2122
+  },
+  {
+   "district": "H22",
+   "name": "Andrew Byron",
+   "slug": "byron",
+   "kind": "returning",
+   "legID": 2099
+  },
+  {
+   "district": "H23",
+   "name": "Liz Storer",
+   "slug": "storer",
+   "kind": "returning",
+   "legID": 2100
+  },
+  {
+   "district": "H24",
+   "name": "Quin Blair",
+   "slug": "blair",
+   "kind": "new",
+   "legID": 2155
+  },
+  {
+   "district": "H25",
+   "name": "John Wetzel",
+   "slug": "wetzel",
+   "kind": "new",
+   "legID": 2156
+  },
+  {
+   "district": "H26",
+   "name": "Dalton Banks",
+   "slug": "banks",
+   "kind": "returning",
+   "legID": 2101
+  },
+  {
+   "district": "H27",
+   "name": "Martha Lawley",
+   "slug": "lawley",
+   "kind": "returning",
+   "legID": 2102
+  },
+  {
+   "district": "H28",
+   "name": "Allen Hogg",
+   "slug": "hogg",
+   "kind": "new",
+   "legID": 2173
+  },
+  {
+   "district": "H29",
+   "name": "Myca Sturtevant",
+   "slug": "sturtevant",
+   "kind": "new",
+   "legID": 2157
+  },
+  {
+   "district": "H30",
+   "name": "Ryan Koltiska",
+   "slug": "koltiska",
+   "kind": "new",
+   "legID": 2158
+  },
+  {
+   "district": "H31",
+   "name": "Douglas Moore",
+   "slug": "moore",
+   "kind": "new",
+   "legID": 2174
+  },
+  {
+   "district": "H32",
+   "name": "Ken Clouston",
+   "slug": "clouston",
+   "kind": "returning",
+   "legID": 2104
+  },
+  {
+   "district": "H33",
+   "name": "Ivan Posey",
+   "slug": "posey",
+   "kind": "returning",
+   "legID": 2141
+  },
+  {
+   "district": "H34",
+   "name": "Pepper Ottman",
+   "slug": "ottman",
+   "kind": "returning",
+   "legID": 2076
+  },
+  {
+   "district": "H35",
+   "name": "Christopher Dresang",
+   "slug": "dresang",
+   "kind": "new",
+   "legID": 2159
+  },
+  {
+   "district": "H36",
+   "name": "Art Washut",
+   "slug": "washut",
+   "kind": "returning",
+   "legID": 2058
+  },
+  {
+   "district": "H37",
+   "name": "Brian Costello",
+   "slug": "costello",
+   "kind": "new",
+   "legID": 2175
+  },
+  {
+   "district": "H38",
+   "name": "Robert Hendry",
+   "slug": "hendry",
+   "kind": "new",
+   "legID": 2176
+  },
+  {
+   "district": "H39",
+   "name": "Cody Wylie",
+   "slug": "wylie",
+   "kind": "returning",
+   "legID": 2107
+  },
+  {
+   "district": "H40",
+   "name": "Marilyn Connolly",
+   "slug": "connolly",
+   "kind": "returning",
+   "legID": 2127
+  },
+  {
+   "district": "H41",
+   "name": "Erin Edwards",
+   "slug": "edwards",
+   "kind": "new",
+   "legID": 2177
+  },
+  {
+   "district": "H42",
+   "name": "Rob Geringer",
+   "slug": "geringer",
+   "kind": "returning",
+   "legID": 2142
+  },
+  {
+   "district": "H43",
+   "name": "Jessica Crowder",
+   "slug": "crowder",
+   "kind": "new",
+   "legID": 2160
+  },
+  {
+   "district": "H44",
+   "name": "Lee Filer",
+   "slug": "filer",
+   "kind": "returning",
+   "legID": 1990
+  },
+  {
+   "district": "H45",
+   "name": "Karlee Provenza",
+   "slug": "provenza",
+   "kind": "returning",
+   "legID": 2080
+  },
+  {
+   "district": "H46",
+   "name": "Cam Wright",
+   "slug": "wright",
+   "kind": "new",
+   "legID": 2178
+  },
+  {
+   "district": "H47",
+   "name": "Eamon O'Toole",
+   "slug": "otoole",
+   "kind": "new",
+   "legID": 2161
+  },
+  {
+   "district": "H48",
+   "name": "Jim Wamsley",
+   "slug": "wamsley",
+   "kind": "new",
+   "legID": 2179
+  },
+  {
+   "district": "H49",
+   "name": "David Walton",
+   "slug": "walton",
+   "kind": "new",
+   "legID": 2162
+  },
+  {
+   "district": "H50",
+   "name": "David Hill",
+   "slug": "hill",
+   "kind": "new",
+   "legID": 2180
+  },
+  {
+   "district": "H51",
+   "name": "Laurie Bratten",
+   "slug": "bratten",
+   "kind": "returning",
+   "legID": 2131
+  },
+  {
+   "district": "H52",
+   "name": "Ronda Boller",
+   "slug": "boller",
+   "kind": "new",
+   "legID": 2163
+  },
+  {
+   "district": "H53",
+   "name": "Christopher Knapp",
+   "slug": "knapp",
+   "kind": "returning",
+   "legID": 2086
+  },
+  {
+   "district": "H54",
+   "name": "Lloyd Larsen",
+   "slug": "larsen",
+   "kind": "returning",
+   "legID": 1988
+  },
+  {
+   "district": "H55",
+   "name": "Carl Manning",
+   "slug": "manning",
+   "kind": "new",
+   "legID": 2165
+  },
+  {
+   "district": "H56",
+   "name": "Elissa Campbell",
+   "slug": "campbell-elissa",
+   "kind": "returning",
+   "legID": 2133
+  },
+  {
+   "district": "H57",
+   "name": "Julie Jarvis",
+   "slug": "jarvis",
+   "kind": "returning",
+   "legID": 2134
+  },
+  {
+   "district": "H58",
+   "name": "Bill Allemand",
+   "slug": "allemand",
+   "kind": "returning",
+   "legID": 2114
+  },
+  {
+   "district": "H59",
+   "name": "J.R. Riggins",
+   "slug": "riggins",
+   "kind": "returning",
+   "legID": 2135
+  },
+  {
+   "district": "H60",
+   "name": "Tony Niemiec",
+   "slug": "niemiec",
+   "kind": "new",
+   "legID": 2115
+  },
+  {
+   "district": "H61",
+   "name": "Andrew Server",
+   "slug": "server",
+   "kind": "new",
+   "legID": 2164
+  },
+  {
+   "district": "H62",
+   "name": "Kevin Campbell",
+   "slug": "campbell-kevin",
+   "kind": "returning",
+   "legID": 2136
+  },
+  {
+   "district": "S01",
+   "name": "Ogden Driskill",
+   "slug": "driskill",
+   "kind": "returning",
+   "legID": 1972
+  },
+  {
+   "district": "S02",
+   "name": "Brian Boner",
+   "slug": "boner",
+   "kind": "holdover",
+   "legID": 2021
+  },
+  {
+   "district": "S03",
+   "name": "Cheri Steinmetz",
+   "slug": "steinmetz",
+   "kind": "returning",
+   "legID": 2011
+  },
+  {
+   "district": "S04",
+   "name": "Tara Nethercott",
+   "slug": "nethercott",
+   "kind": "holdover",
+   "legID": 2029
+  },
+  {
+   "district": "S05",
+   "name": "Lauren Schoenfeld",
+   "slug": "schoenfeld",
+   "kind": "new",
+   "legID": 2166
+  },
+  {
+   "district": "S06",
+   "name": "Taft Love",
+   "slug": "love",
+   "kind": "returning",
+   "legID": 2145
+  },
+  {
+   "district": "S07",
+   "name": "Mark Rinne",
+   "slug": "rinne",
+   "kind": "new",
+   "legID": 2167
+  },
+  {
+   "district": "S08",
+   "name": "Jared Olsen",
+   "slug": "olsen",
+   "kind": "holdover",
+   "legID": 2035
+  },
+  {
+   "district": "S09",
+   "name": "Chris Rothfuss",
+   "slug": "rothfuss",
+   "kind": "returning",
+   "legID": 1971
+  },
+  {
+   "district": "S10",
+   "name": "Gary Crum",
+   "slug": "crum",
+   "kind": "holdover",
+   "legID": 2144
+  },
+  {
+   "district": "S11",
+   "name": "Bob Davis",
+   "slug": "davis",
+   "kind": "switch",
+   "legID": 2110
+  },
+  {
+   "district": "S12",
+   "name": "John Kolb",
+   "slug": "kolb",
+   "kind": "holdover",
+   "legID": 2066
+  },
+  {
+   "district": "S13",
+   "name": "Stacy Jones",
+   "slug": "jones",
+   "kind": "returning",
+   "legID": 2088
+  },
+  {
+   "district": "S14",
+   "name": "Laura Taliaferro (formerly Pearson)",
+   "slug": "taliaferro",
+   "kind": "holdover",
+   "legID": 2138
+  },
+  {
+   "district": "S15",
+   "name": "Wendy Schuler",
+   "slug": "schuler",
+   "kind": "returning",
+   "legID": 2062
+  },
+  {
+   "district": "S16",
+   "name": "Dan Dockstader",
+   "slug": "dockstader",
+   "kind": "holdover",
+   "legID": 1048
+  },
+  {
+   "district": "S17",
+   "name": "Mike Gierau",
+   "slug": "gierau",
+   "kind": "returning",
+   "legID": 2027
+  },
+  {
+   "district": "S18",
+   "name": "Tim French",
+   "slug": "french",
+   "kind": "holdover",
+   "legID": 2067
+  },
+  {
+   "district": "S19",
+   "name": "R. J. Kost",
+   "slug": "kost",
+   "kind": "new",
+   "legID": 2063
+  },
+  {
+   "district": "S20",
+   "name": "Ed Cooper",
+   "slug": "cooper",
+   "kind": "holdover",
+   "legID": 2068
+  },
+  {
+   "district": "S21",
+   "name": "Melissa Butcher",
+   "slug": "butcher",
+   "kind": "new",
+   "legID": 2147
+  },
+  {
+   "district": "S22",
+   "name": "Barry Crago",
+   "slug": "crago",
+   "kind": "holdover",
+   "legID": 2078
+  },
+  {
+   "district": "S23",
+   "name": "Abby Angelos",
+   "slug": "angelos",
+   "kind": "switch",
+   "legID": 2091
+  },
+  {
+   "district": "S24",
+   "name": "Troy McKeown",
+   "slug": "mckeown",
+   "kind": "holdover",
+   "legID": 2069
+  },
+  {
+   "district": "S25",
+   "name": "Cale Case",
+   "slug": "case",
+   "kind": "returning",
+   "legID": 945
+  },
+  {
+   "district": "S26",
+   "name": "Tim Salazar",
+   "slug": "salazar",
+   "kind": "holdover",
+   "legID": 2028
+  },
+  {
+   "district": "S27",
+   "name": "Kevin Helling",
+   "slug": "helling",
+   "kind": "new",
+   "legID": 2168
+  },
+  {
+   "district": "S28",
+   "name": "Jim Anderson",
+   "slug": "anderson",
+   "kind": "holdover",
+   "legID": 1985
+  },
+  {
+   "district": "S29",
+   "name": "Lisa Engebretsen",
+   "slug": "engebretsen",
+   "kind": "new",
+   "legID": 2148
+  },
+  {
+   "district": "S30",
+   "name": "Charles Scott",
+   "slug": "scott",
+   "kind": "holdover",
+   "legID": 294
+  },
+  {
+   "district": "S31",
+   "name": "Evie Brennan",
+   "slug": "brennan",
+   "kind": "returning",
+   "legID": 2090
+  }
+ ]
+}

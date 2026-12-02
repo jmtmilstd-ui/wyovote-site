@@ -1,0 +1,931 @@
+{
+ "_how": "One data-file change drops the leadership and committee block in. Status 'preliminary' since Dec 1, 2026 from the wyoleg.gov Nov 18, 2026 news release (Michael OK t889u). Then set status to 'preliminary' (or 'final' after the Jan 12 session vote and posted assignments), fill the lists, and rerun tools/officials2027/build_officials_2027.py. Use only official Legislature sources or Michael's supplied caucus data; record the source.",
+ "status": "preliminary",
+ "label_preliminary": "Preliminary – final after the Jan 12, 2027 swearing-in",
+ "source": "Wyoming Legislature news release, Nov 18, 2026 (caucus selections of Nov 14, 2026)",
+ "as_of": "2026-12-01",
+ "leadership": {
+  "House": [
+   {
+    "role": "Speaker of the House (nominated)",
+    "name": "Lloyd Larsen",
+    "district": "H54"
+   },
+   {
+    "role": "Speaker Pro Tempore (nominated)",
+    "name": "Andrew Byron",
+    "district": "H22"
+   },
+   {
+    "role": "Majority Floor Leader",
+    "name": "JD Williams",
+    "district": "H02"
+   },
+   {
+    "role": "Majority Whip",
+    "name": "Cody Wylie",
+    "district": "H39"
+   },
+   {
+    "role": "Minority Floor Leader",
+    "name": "Mike Yin",
+    "district": "H16"
+   },
+   {
+    "role": "Minority Whip",
+    "name": "Karlee Provenza",
+    "district": "H45"
+   },
+   {
+    "role": "Minority Caucus Chairman",
+    "name": "Trey Sherwood",
+    "district": "H14"
+   }
+  ],
+  "Senate": [
+   {
+    "role": "President of the Senate (nominated)",
+    "name": "Tara Nethercott",
+    "district": "S04"
+   },
+   {
+    "role": "Vice President of the Senate (nominated)",
+    "name": "Ed Cooper",
+    "district": "S20"
+   },
+   {
+    "role": "Majority Floor Leader",
+    "name": "Wendy Schuler",
+    "district": "S15"
+   },
+   {
+    "role": "Minority Floor Leader",
+    "name": "Mike Gierau",
+    "district": "S17"
+   },
+   {
+    "role": "Minority Whip",
+    "name": "Chris Rothfuss",
+    "district": "S09"
+   }
+  ]
+ },
+ "committees": [
+  {
+   "chamber": "Senate",
+   "name": "Judiciary",
+   "members": [
+    {
+     "name": "Barry Crago",
+     "district": "S22",
+     "role": "Chairman"
+    },
+    {
+     "name": "R.J. Kost",
+     "district": "S19",
+     "role": "Member"
+    },
+    {
+     "name": "Jared Olsen",
+     "district": "S08",
+     "role": "Member"
+    },
+    {
+     "name": "Cheri Steinmetz",
+     "district": "S03",
+     "role": "Member"
+    },
+    {
+     "name": "Laura Taliaferro",
+     "district": "S14",
+     "role": "Member"
+    }
+   ]
+  },
+  {
+   "chamber": "Senate",
+   "name": "Appropriations",
+   "members": [
+    {
+     "name": "Ogden Driskill",
+     "district": "S01",
+     "role": "Chairman"
+    },
+    {
+     "name": "Gary Crum",
+     "district": "S10",
+     "role": "Member"
+    },
+    {
+     "name": "Dan Dockstader",
+     "district": "S16",
+     "role": "Member"
+    },
+    {
+     "name": "Mike Gierau",
+     "district": "S17",
+     "role": "Member"
+    },
+    {
+     "name": "John Kolb",
+     "district": "S12",
+     "role": "Member"
+    }
+   ]
+  },
+  {
+   "chamber": "Senate",
+   "name": "Revenue",
+   "members": [
+    {
+     "name": "Taft Love",
+     "district": "S06",
+     "role": "Chairman"
+    },
+    {
+     "name": "Melissa Butcher",
+     "district": "S21",
+     "role": "Member"
+    },
+    {
+     "name": "Cale Case",
+     "district": "S25",
+     "role": "Member"
+    },
+    {
+     "name": "Lisa Engebretsen",
+     "district": "S29",
+     "role": "Member"
+    },
+    {
+     "name": "Troy McKeown",
+     "district": "S24",
+     "role": "Member"
+    }
+   ]
+  },
+  {
+   "chamber": "Senate",
+   "name": "Education",
+   "members": [
+    {
+     "name": "Jared Olsen",
+     "district": "S08",
+     "role": "Chairman"
+    },
+    {
+     "name": "Evie Brennan",
+     "district": "S31",
+     "role": "Member"
+    },
+    {
+     "name": "R.J. Kost",
+     "district": "S19",
+     "role": "Member"
+    },
+    {
+     "name": "Chris Rothfuss",
+     "district": "S09",
+     "role": "Member"
+    },
+    {
+     "name": "Wendy Schuler",
+     "district": "S15",
+     "role": "Member"
+    }
+   ]
+  },
+  {
+   "chamber": "Senate",
+   "name": "Agriculture, State and Public Lands & Water Resources",
+   "members": [
+    {
+     "name": "Bob Davis",
+     "district": "S11",
+     "role": "Chairman"
+    },
+    {
+     "name": "Barry Crago",
+     "district": "S22",
+     "role": "Member"
+    },
+    {
+     "name": "Tim French",
+     "district": "S18",
+     "role": "Member"
+    },
+    {
+     "name": "Taft Love",
+     "district": "S06",
+     "role": "Member"
+    },
+    {
+     "name": "Cheri Steinmetz",
+     "district": "S03",
+     "role": "Member"
+    }
+   ]
+  },
+  {
+   "chamber": "Senate",
+   "name": "Travel, Recreation, Wildlife & Cultural Resources",
+   "members": [
+    {
+     "name": "Stacy Jones",
+     "district": "S13",
+     "role": "Chairman"
+    },
+    {
+     "name": "Abby Angelos",
+     "district": "S23",
+     "role": "Member"
+    },
+    {
+     "name": "Melissa Butcher",
+     "district": "S21",
+     "role": "Member"
+    },
+    {
+     "name": "Kevin Helling",
+     "district": "S27",
+     "role": "Member"
+    },
+    {
+     "name": "Laura Taliaferro",
+     "district": "S14",
+     "role": "Member"
+    }
+   ]
+  },
+  {
+   "chamber": "Senate",
+   "name": "Corporations, Elections & Political Subdivisions",
+   "members": [
+    {
+     "name": "Cale Case",
+     "district": "S25",
+     "role": "Chairman"
+    },
+    {
+     "name": "Brian Boner",
+     "district": "S02",
+     "role": "Member"
+    },
+    {
+     "name": "Lisa Engebretsen",
+     "district": "S29",
+     "role": "Member"
+    },
+    {
+     "name": "Tim French",
+     "district": "S18",
+     "role": "Member"
+    },
+    {
+     "name": "Mark Rinne",
+     "district": "S07",
+     "role": "Member"
+    }
+   ]
+  },
+  {
+   "chamber": "Senate",
+   "name": "Transportation, Highways & Military Affairs",
+   "members": [
+    {
+     "name": "Brian Boner",
+     "district": "S02",
+     "role": "Chairman"
+    },
+    {
+     "name": "Ed Cooper",
+     "district": "S20",
+     "role": "Member"
+    },
+    {
+     "name": "Troy McKeown",
+     "district": "S24",
+     "role": "Member"
+    },
+    {
+     "name": "Tim Salazar",
+     "district": "S26",
+     "role": "Member"
+    },
+    {
+     "name": "Lauren Schoenfeld",
+     "district": "S05",
+     "role": "Member"
+    }
+   ]
+  },
+  {
+   "chamber": "Senate",
+   "name": "Minerals, Business & Economic Development",
+   "members": [
+    {
+     "name": "Jim Anderson",
+     "district": "S28",
+     "role": "Chairman"
+    },
+    {
+     "name": "Ed Cooper",
+     "district": "S20",
+     "role": "Member"
+    },
+    {
+     "name": "Bob Davis",
+     "district": "S11",
+     "role": "Member"
+    },
+    {
+     "name": "Stacy Jones",
+     "district": "S13",
+     "role": "Member"
+    },
+    {
+     "name": "Chris Rothfuss",
+     "district": "S09",
+     "role": "Member"
+    }
+   ]
+  },
+  {
+   "chamber": "Senate",
+   "name": "Labor, Health & Social Services",
+   "members": [
+    {
+     "name": "Evie Brennan",
+     "district": "S31",
+     "role": "Chairman"
+    },
+    {
+     "name": "Kevin Helling",
+     "district": "S27",
+     "role": "Member"
+    },
+    {
+     "name": "Mark Rinne",
+     "district": "S07",
+     "role": "Member"
+    },
+    {
+     "name": "Lauren Schoenfeld",
+     "district": "S05",
+     "role": "Member"
+    },
+    {
+     "name": "Charles Scott",
+     "district": "S30",
+     "role": "Member"
+    }
+   ]
+  },
+  {
+   "chamber": "House",
+   "name": "Judiciary",
+   "members": [
+    {
+     "name": "Art Washut",
+     "district": "H36",
+     "role": "Chairman"
+    },
+    {
+     "name": "Laurie Bratten",
+     "district": "H51",
+     "role": "Member"
+    },
+    {
+     "name": "Ken Chestek",
+     "district": "H13",
+     "role": "Member"
+    },
+    {
+     "name": "David Hill",
+     "district": "H50",
+     "role": "Member"
+    },
+    {
+     "name": "Tony Niemiec",
+     "district": "H60",
+     "role": "Member"
+    },
+    {
+     "name": "Joe Speckner",
+     "district": "H05",
+     "role": "Member"
+    },
+    {
+     "name": "Clarence Styvar",
+     "district": "H12",
+     "role": "Member"
+    },
+    {
+     "name": "John Wetzel",
+     "district": "H25",
+     "role": "Member"
+    },
+    {
+     "name": "Boyd Wiggam",
+     "district": "H09",
+     "role": "Member"
+    }
+   ]
+  },
+  {
+   "chamber": "House",
+   "name": "Appropriations",
+   "members": [
+    {
+     "name": "Bob Nicholas",
+     "district": "H07",
+     "role": "Chairman"
+    },
+    {
+     "name": "Justin Fornstrom",
+     "district": "H10",
+     "role": "Member"
+    },
+    {
+     "name": "J.R. Riggins",
+     "district": "H59",
+     "role": "Member"
+    },
+    {
+     "name": "Trey Sherwood",
+     "district": "H14",
+     "role": "Member"
+    },
+    {
+     "name": "Albert Sommers",
+     "district": "H20",
+     "role": "Member"
+    },
+    {
+     "name": "Pam Thayer",
+     "district": "H15",
+     "role": "Member"
+    },
+    {
+     "name": "Cody Wylie",
+     "district": "H39",
+     "role": "Member"
+    }
+   ]
+  },
+  {
+   "chamber": "House",
+   "name": "Revenue",
+   "members": [
+    {
+     "name": "Elissa Campbell",
+     "district": "H56",
+     "role": "Chairman"
+    },
+    {
+     "name": "Elizabeth Bingham",
+     "district": "H17",
+     "role": "Member"
+    },
+    {
+     "name": "Christopher Dresang",
+     "district": "H35",
+     "role": "Member"
+    },
+    {
+     "name": "Jeremy Haroldson",
+     "district": "H04",
+     "role": "Member"
+    },
+    {
+     "name": "Douglas Moore",
+     "district": "H31",
+     "role": "Member"
+    },
+    {
+     "name": "Luke Reiner",
+     "district": "H08",
+     "role": "Member"
+    },
+    {
+     "name": "Chad Stephens",
+     "district": "H19",
+     "role": "Member"
+    },
+    {
+     "name": "Liz Storer",
+     "district": "H23",
+     "role": "Member"
+    },
+    {
+     "name": "Myca Sturtevant",
+     "district": "H29",
+     "role": "Member"
+    }
+   ]
+  },
+  {
+   "chamber": "House",
+   "name": "Education",
+   "members": [
+    {
+     "name": "McKay Erickson",
+     "district": "H21",
+     "role": "Chairman"
+    },
+    {
+     "name": "Troy Claycomb",
+     "district": "H01",
+     "role": "Member"
+    },
+    {
+     "name": "Christopher Dresang",
+     "district": "H35",
+     "role": "Member"
+    },
+    {
+     "name": "Julie Jarvis",
+     "district": "H57",
+     "role": "Member"
+    },
+    {
+     "name": "Christopher Knapp",
+     "district": "H53",
+     "role": "Member"
+    },
+    {
+     "name": "Carl Manning",
+     "district": "H55",
+     "role": "Member"
+    },
+    {
+     "name": "Eamon O’Toole",
+     "district": "H47",
+     "role": "Member"
+    },
+    {
+     "name": "Ivan Posey",
+     "district": "H33",
+     "role": "Member"
+    },
+    {
+     "name": "Cam Wright",
+     "district": "H46",
+     "role": "Member"
+    }
+   ]
+  },
+  {
+   "chamber": "House",
+   "name": "Agriculture, State and Public Lands & Water Resources",
+   "members": [
+    {
+     "name": "Dalton Banks",
+     "district": "H26",
+     "role": "Chairman"
+    },
+    {
+     "name": "Bill Allemand",
+     "district": "H58",
+     "role": "Member"
+    },
+    {
+     "name": "Brian Costello",
+     "district": "H37",
+     "role": "Member"
+    },
+    {
+     "name": "Jessica Crowder",
+     "district": "H43",
+     "role": "Member"
+    },
+    {
+     "name": "Erin Edwards",
+     "district": "H41",
+     "role": "Member"
+    },
+    {
+     "name": "Robert Hendry",
+     "district": "H38",
+     "role": "Member"
+    },
+    {
+     "name": "Allen Hogg",
+     "district": "H28",
+     "role": "Member"
+    },
+    {
+     "name": "Eamon O’Toole",
+     "district": "H47",
+     "role": "Member"
+    },
+    {
+     "name": "Tomi Strock",
+     "district": "H06",
+     "role": "Member"
+    }
+   ]
+  },
+  {
+   "chamber": "House",
+   "name": "Travel, Recreation, Wildlife & Cultural Resources",
+   "members": [
+    {
+     "name": "Andrew Byron",
+     "district": "H22",
+     "role": "Chairman"
+    },
+    {
+     "name": "Quin Blair",
+     "district": "H24",
+     "role": "Member"
+    },
+    {
+     "name": "Troy Claycomb",
+     "district": "H01",
+     "role": "Member"
+    },
+    {
+     "name": "Brian Costello",
+     "district": "H37",
+     "role": "Member"
+    },
+    {
+     "name": "Allen Hogg",
+     "district": "H28",
+     "role": "Member"
+    },
+    {
+     "name": "Kenneth Roberts",
+     "district": "H18",
+     "role": "Member"
+    },
+    {
+     "name": "Chad Stephens",
+     "district": "H19",
+     "role": "Member"
+    },
+    {
+     "name": "Liz Storer",
+     "district": "H23",
+     "role": "Member"
+    },
+    {
+     "name": "David Walton",
+     "district": "H49",
+     "role": "Member"
+    }
+   ]
+  },
+  {
+   "chamber": "House",
+   "name": "Corporations, Elections & Political Subdivisions",
+   "members": [
+    {
+     "name": "Lee Filer",
+     "district": "H44",
+     "role": "Chairman"
+    },
+    {
+     "name": "Elizabeth Bingham",
+     "district": "H17",
+     "role": "Member"
+    },
+    {
+     "name": "Kevin Campbell",
+     "district": "H62",
+     "role": "Member"
+    },
+    {
+     "name": "Marilyn Connolly",
+     "district": "H40",
+     "role": "Member"
+    },
+    {
+     "name": "Jeremy Haroldson",
+     "district": "H04",
+     "role": "Member"
+    },
+    {
+     "name": "Karlee Provenza",
+     "district": "H45",
+     "role": "Member"
+    },
+    {
+     "name": "Kenneth Roberts",
+     "district": "H18",
+     "role": "Member"
+    },
+    {
+     "name": "Myca Sturtevant",
+     "district": "H29",
+     "role": "Member"
+    },
+    {
+     "name": "Mike Yin",
+     "district": "H16",
+     "role": "Member"
+    }
+   ]
+  },
+  {
+   "chamber": "House",
+   "name": "Transportation, Highways & Military Affairs",
+   "members": [
+    {
+     "name": "Rob Geringer",
+     "district": "H42",
+     "role": "Chairman"
+    },
+    {
+     "name": "Ronda Boller",
+     "district": "H52",
+     "role": "Member"
+    },
+    {
+     "name": "Earl Collier",
+     "district": "H03",
+     "role": "Member"
+    },
+    {
+     "name": "Erin Edwards",
+     "district": "H41",
+     "role": "Member"
+    },
+    {
+     "name": "Julie Jarvis",
+     "district": "H57",
+     "role": "Member"
+    },
+    {
+     "name": "Ivan Posey",
+     "district": "H33",
+     "role": "Member"
+    },
+    {
+     "name": "Luke Reiner",
+     "district": "H08",
+     "role": "Member"
+    },
+    {
+     "name": "Andrew Server",
+     "district": "H61",
+     "role": "Member"
+    },
+    {
+     "name": "Jim Wamsley",
+     "district": "H48",
+     "role": "Member"
+    }
+   ]
+  },
+  {
+   "chamber": "House",
+   "name": "Minerals, Business & Economic Development",
+   "members": [
+    {
+     "name": "Martha Lawley",
+     "district": "H27",
+     "role": "Chairman"
+    },
+    {
+     "name": "Quin Blair",
+     "district": "H24",
+     "role": "Member"
+    },
+    {
+     "name": "Kevin Campbell",
+     "district": "H62",
+     "role": "Member"
+    },
+    {
+     "name": "Jessica Crowder",
+     "district": "H43",
+     "role": "Member"
+    },
+    {
+     "name": "Robert Hendry",
+     "district": "H38",
+     "role": "Member"
+    },
+    {
+     "name": "Douglas Moore",
+     "district": "H31",
+     "role": "Member"
+    },
+    {
+     "name": "Karlee Provenza",
+     "district": "H45",
+     "role": "Member"
+    },
+    {
+     "name": "David Walton",
+     "district": "H49",
+     "role": "Member"
+    },
+    {
+     "name": "Cam Wright",
+     "district": "H46",
+     "role": "Member"
+    }
+   ]
+  },
+  {
+   "chamber": "House",
+   "name": "Labor, Health & Social Services",
+   "members": [
+    {
+     "name": "Ken Clouston",
+     "district": "H32",
+     "role": "Chairman"
+    },
+    {
+     "name": "Ronda Boller",
+     "district": "H52",
+     "role": "Member"
+    },
+    {
+     "name": "Marilyn Connolly",
+     "district": "H40",
+     "role": "Member"
+    },
+    {
+     "name": "Ryan Koltiska",
+     "district": "H30",
+     "role": "Member"
+    },
+    {
+     "name": "Carl Manning",
+     "district": "H55",
+     "role": "Member"
+    },
+    {
+     "name": "Pepper Ottman",
+     "district": "H34",
+     "role": "Member"
+    },
+    {
+     "name": "Britney Tennant",
+     "district": "H11",
+     "role": "Member"
+    },
+    {
+     "name": "Jim Wamsley",
+     "district": "H48",
+     "role": "Member"
+    },
+    {
+     "name": "Mike Yin",
+     "district": "H16",
+     "role": "Member"
+    }
+   ]
+  }
+ ],
+ "_shape_example": {
+  "leadership": {
+   "House": [
+    {
+     "role": "Speaker of the House",
+     "district": "H00"
+    }
+   ],
+   "Senate": [
+    {
+     "role": "President of the Senate",
+     "district": "S00"
+    }
+   ]
+  },
+  "committees": [
+   {
+    "chamber": "House",
+    "name": "Appropriations",
+    "members": [
+     {
+      "district": "H00",
+      "role": "Chair"
+     },
+     {
+      "district": "H00",
+      "role": "Member"
+     }
+    ]
+   }
+  ]
+ },
+ "sources": [
+  {
+   "title": "Wyoming Legislature news release, Nov 18, 2026: leadership and committee assignments for the 69th Legislature",
+   "url": "https://wyoleg.gov/MediaRoomDocs/LeadershipandCommitteeAssignmentsFinalizedfor69thLegislature.pdf"
+  },
+  {
+   "title": "WyoFile, Nov 14, 2026",
+   "url": "https://wyofile.com/after-voters-sweep-away-freedom-caucus-traditional-republicans-set-to-lead-wyoming-legislature/"
+  },
+  {
+   "title": "Cowboy State Daily, Nov 14, 2026",
+   "url": "https://cowboystatedaily.com/2026/11/14/tara-nethercott-elected-wyoming-senate-president-lloyd-larsen-house-speaker/"
+  }
+ ]
+}
